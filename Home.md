@@ -3,6 +3,9 @@
 ### Examples
 
 #### Ansible
+
+_props to @brobare_
+
 ```
 ---
 - hosts: localhost
