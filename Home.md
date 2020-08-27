@@ -4,7 +4,7 @@
 
 #### Ansible
 
-_props to @brobare_
+_props to [@brobare](https://github.com/brobare)
 
 ```
 ---
