@@ -1,6 +1,5 @@
 ### Welcome to the netpalm wiki!
 
-
 ### Examples
 
 #### Ansible
