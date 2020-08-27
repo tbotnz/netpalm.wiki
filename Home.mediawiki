@@ -1,3 +1,5 @@
 ### Welcome to the netpalm wiki!
 
-[examples]
+%TOC%
+
+##Examples
