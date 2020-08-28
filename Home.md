@@ -2,6 +2,24 @@
 
 ### Examples
 
+### Python
+
+```
+import requests
+
+url = "127.0.0.1:9000/getconfig"
+
+payload = "{\n\t\"library\": \"napalm\",\n\t\"connection_args\": {\n\t\t\"device_type\": \"cisco_ios\",\n\t\t\"host\": \"10.0.2.24\",\n\t\t\"username\": \"admin\",\n\t\t\"password\": \"admin\"\n\t},\n\t\"command\": \"show run | i hostname\",\n\t\"queue_strategy\": \"pinned\"\n}"
+headers = {
+  'x-api-key': '2a84465a-cf38-46b2-9d86-b84Q7d57f288',
+  'Content-Type': 'application/json'
+}
+
+response = requests.request("POST", url, headers=headers, data = payload)
+
+print(response.text.encode('utf8'))
+```
+
 #### Ansible
 
 _props to [@brobare](https://github.com/brobare)_
